@@ -1,0 +1,2 @@
+# Pin the stable MkDocs major version; review upgrades in a pull request.
+mkdocs==1.6.1

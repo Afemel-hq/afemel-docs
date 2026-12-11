@@ -1,0 +1,66 @@
+/* Local system fonts and restrained colors; no remote font or analytics calls. */
+:root {
+  --af-accent: #145b49;
+  --af-canvas: #f7f8f6;
+  --af-ink: #202a27;
+  --af-muted: #53615b;
+  --af-line: #dce3de;
+  --bs-link-color: #145b49;
+  --bs-link-hover-color: #0a3e30;
+}
+html { scroll-padding-top: 5rem; }
+body {
+  background: var(--af-canvas);
+  background-image: none;
+  color: var(--af-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.navbar { border-bottom: 1px solid var(--af-line); box-shadow: none; }
+.navbar-brand { font-weight: 700; letter-spacing: -.025em; }
+.navbar .nav-link { font-weight: 500; }
+.dropdown-menu { border-color: var(--af-line); border-radius: .55rem; }
+h1, h2, h3, h4 { color: var(--af-ink); line-height: 1.25; font-weight: 650; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -.035em; margin: 1rem 0 1.4rem; }
+h2 { font-size: 1.5rem; margin-top: 2.4rem; margin-bottom: 1rem; letter-spacing: -.02em; }
+h3 { font-size: 1.15rem; margin-top: 1.8rem; }
+p, li { max-width: 78ch; }
+li { margin-bottom: .3rem; }
+a { text-underline-offset: .2em; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid #ad7420; outline-offset: 3px;
+}
+main, .col-md-9[role="main"] { padding-bottom: 3rem; }
+.bs-sidebar .nav > li > a { border-radius: .3rem; }
+.bs-sidebar .nav > li > a.active { color: var(--af-accent); font-weight: 650; }
+table { font-size: .94rem; line-height: 1.6; }
+.table > :not(caption) > * > * { padding: .8rem .9rem; border-color: var(--af-line); }
+thead th { color: var(--af-ink); background: #eaf0eb !important; font-weight: 650; }
+pre { padding: 1.15rem; border: 1px solid var(--af-line); border-radius: .5rem; background: #eef2ee; }
+code { overflow-wrap: anywhere; }
+pre code { overflow-wrap: normal; }
+img { max-width: 100%; height: auto; }
+footer { font-size: .85rem; color: var(--af-muted); }
+.headerlink { color: var(--af-muted); opacity: .45; }
+[data-bs-theme="dark"] {
+  --af-canvas: #18211e; --af-ink: #e9efe9; --af-muted: #bac9be;
+  --af-line: #405149; --af-accent: #a1dbc2;
+  --bs-link-color: #a1dbc2; --bs-link-hover-color: #d0f0e0;
+}
+[data-bs-theme="dark"] thead th,
+[data-bs-theme="dark"] pre { background: #25372e !important; }
+@media (max-width: 767px) {
+  body { line-height: 1.65; }
+  h1 { margin-top: .8rem; }
+  .table { display: block; overflow-x: auto; }
+  .table th, .table td { min-width: 8.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  .navbar, .bs-sidebar, .headerlink, footer { display: none !important; }
+  body { background: white; color: black; }
+  .col-md-9 { width: 100%; }
+  h2, h3 { break-after: avoid; }
+  tr, img { break-inside: avoid; }
+}

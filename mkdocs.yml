@@ -1,0 +1,55 @@
+site_name: Afemel Documentation
+site_description: Product design and engineering specifications for independent construction monitoring in Ghana.
+site_author: Afemel
+use_directory_urls: true
+strict: true
+theme:
+  name: mkdocs
+  color_mode: light
+  user_color_mode_toggle: true
+  nav_style: light
+  highlightjs: false
+  locale: en
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+extra_css:
+  - assets/stylesheets/afemel.css
+nav:
+  - Start here: index.md
+  - Product:
+      - Purpose and scope: product/overview.md
+      - Roles and permissions: product/permissions.md
+      - Decisions and assumptions: product/decisions.md
+  - Experience:
+      - Design principles: experience/design.md
+      - Owner screens: experience/owner.md
+      - Staff screens: experience/staff.md
+  - Workflows:
+      - Project onboarding: workflows/onboarding.md
+      - Visits and scheduling: workflows/visits.md
+      - Review and publication: workflows/reports.md
+      - Issues and changes: workflows/issues.md
+      - Offline capture and sync: workflows/offline.md
+  - Features:
+      - Media and provenance: features/media.md
+      - Documents and versions: features/documents.md
+      - Spending records: features/spending.md
+      - Contacts and notifications: features/communication.md
+  - Engineering:
+      - Architecture: engineering/architecture.md
+      - Data model: engineering/data-model.md
+      - API contract outline: engineering/api.md
+      - Security and recovery: engineering/security.md
+  - Delivery:
+      - Stack and costs: delivery/stack-costs.md
+      - Implementation plan: delivery/roadmap.md
+      - Acceptance criteria: delivery/acceptance.md
+      - Operations and measures: delivery/operations.md
+      - GitHub Pages publishing: delivery/publishing.md
+      - Sources: delivery/sources.md
